@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **English**
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 A lightweight Windows desktop utility for discovering, organizing, and opening PC game save directories. Built for Windows 11 using Python's standard-library Tkinter.
 
 **Current version: 1.0.0** · **Platform: Windows 11 x64**
@@ -40,3 +42,7 @@ Because scanning relies on common directory heuristics, unusual install location
 - [CHANGELOG.en.md](CHANGELOG.en.md) / [CHANGELOG.md](CHANGELOG.md): Release changelog (English / Chinese)
 
 Keep the executable and its UI state file in the same folder. Do not commit your personal `存档管家.ini` or cached `icon/` cover folder to the repository.
+
+## License
+
+Original source code and documentation in this repository are licensed under [MITNC-1.1 (MIT + No Capture License)](LICENSE) (from [the-shop/mitnc](https://github.com/the-shop/mitnc)). Third-party services and data sources remain governed by their respective terms.

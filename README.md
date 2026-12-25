@@ -2,6 +2,8 @@
 
 **简体中文** | [English](README.en.md)
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 轻量级 Windows 桌面工具，用于发现、归类和打开 PC 游戏存档目录。适用于 Windows 11，基于 Python 标准库 Tkinter 构建。
 
 **当前版本：1.0.0** · **平台：Windows 11 x64**
@@ -39,4 +41,8 @@ py 存档管家.py
 - `使用说明.md`：中文详细说明
 
 应用与界面状态文件请放在同一目录。不要将个人的 `存档管家.ini` 或下载后的 `icon/` 游戏封面缓存提交到仓库。
+
+## 许可
+
+本仓库原创源码与技术文档采用 [MITNC-1.1（MIT + No Capture License）](LICENSE)（源自 [the-shop/mitnc](https://github.com/the-shop/mitnc)）。第三方服务与数据来源各自适用其条款。
 
