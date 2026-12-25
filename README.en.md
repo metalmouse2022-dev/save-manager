@@ -3,6 +3,11 @@
 [简体中文](README.md) | **English**
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: Windows 11](https://img.shields.io/badge/Platform-Windows%2011%20x64-0078D6.svg)](#)
+[![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-0EA5E9.svg)](#)
+[![Python: 3.10+ stdlib](https://img.shields.io/badge/Python-3.10%2B%20Tkinter-6366F1.svg)](#)
+
+![save-manager architecture and technical overview](docs/architecture-overview.en.svg)
 
 A lightweight Windows desktop utility for discovering, organizing, and opening PC game save directories. Built for Windows 11 using Python's standard-library Tkinter.
 

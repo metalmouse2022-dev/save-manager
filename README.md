@@ -3,6 +3,11 @@
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: Windows 11](https://img.shields.io/badge/Platform-Windows%2011%20x64-0078D6.svg)](#)
+[![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-0EA5E9.svg)](#)
+[![Python: 3.10+ stdlib](https://img.shields.io/badge/Python-3.10%2B%20Tkinter-6366F1.svg)](#)
+
+![save-manager 架构与技术总览](docs/architecture-overview.svg)
 
 轻量级 Windows 桌面工具，用于发现、归类和打开 PC 游戏存档目录。适用于 Windows 11，基于 Python 标准库 Tkinter 构建。
 
