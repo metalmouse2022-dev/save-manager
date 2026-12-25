@@ -1,5 +1,7 @@
 # 存档管家 (Save Manager)
 
+**简体中文** | [English](README.en.md)
+
 轻量级 Windows 桌面工具，用于发现、归类和打开 PC 游戏存档目录。适用于 Windows 11，基于 Python 标准库 Tkinter 构建。
 
 **当前版本：1.0.0** · **平台：Windows 11 x64**

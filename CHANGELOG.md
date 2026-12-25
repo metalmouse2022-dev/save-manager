@@ -1,5 +1,7 @@
 # 更新记录
 
+**简体中文** | [English](CHANGELOG.en.md)
+
 ## 1.0.0 — 2026-10-10
 
 - 初始 Windows 11 x64 发布。
